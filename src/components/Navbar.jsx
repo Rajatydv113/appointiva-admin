@@ -30,7 +30,7 @@ const Navbar = () => {
           {aToken ? "Admin" : "Doctor"}
         </p>
 
-        <NavLink to="http://localhost:5173/">
+        <NavLink to="https://appointiva-frontend.vercel.app/">
           <li className="py-1 border border-primary rounded-full px-5 list-none">
             User Panel
           </li>
